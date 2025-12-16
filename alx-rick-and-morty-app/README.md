@@ -1,15 +1,21 @@
-# Rick and Morty GraphQL Explorer (Next.js + Apollo Client)
+# Rick and Morty GraphQL App — ErrorBoundary Implementation
 
-This project is a continuation of the Rick and Morty GraphQL app, demonstrating how to query the GraphQL endpoint and display episodes with pagination in a React frontend.
-
-## Objective
-Learn how to query the Rick and Morty GraphQL endpoint using Apollo Client and display paginated episode data in a modern Next.js application.
+This project demonstrates how to implement a **React Error Boundary** in a Next.js application using TypeScript. The `ErrorBoundary` component catches runtime JavaScript errors in its child component tree and provides a fallback UI with error recovery.
 
 ---
 
-## Project Setup
+## Objective
+Implement an `ErrorBoundary` class component in TypeScript that can:
+
+- Catch JavaScript errors in child components
+- Display a fallback UI when errors occur
+- Allow users to retry by resetting the error state
+
+---
+
+## Implementation Instructions
 
 ### 1. Duplicate Previous Project
 ```bash
-cp -r ../alx-graphql-0x01 ../alx-graphql-0x02
-cd ../alx-graphql-0x02/alx-rick-and-morty-app
+cp -r ../alx-graphql-0x02 ../alx-graphql-0x03
+cd ../alx-graphql-0x03/alx-rick-and-morty-app
